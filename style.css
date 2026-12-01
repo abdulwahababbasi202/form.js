@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f0; /* Off-white background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+fieldset {
+    width: 380px;
+    background-color: #ffffff;
+    border: 2px solid #1a3c28; /* Dark Green Border */
+    border-radius: 12px;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+legend {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #1a3c28; /* Dark Green */
+    padding: 0 12px;
+    text-transform: capitalize;
+}
+
+input {
+    height: 42px;
+    width: 100%; /* 400px se 100% kiya taake fieldset se bahar na nikle */
+    padding-left: 12px;
+    padding-right: 40px; 
+    border-radius: 8px;
+    border: 1.5px solid #ccc;
+    background-color: #fafafa;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Input pe click karne se border dark green hoga */
+input:focus {
+    border-color: #1a3c28;
+    background-color: #ffffff;
+}
+
+.pass-box {
+    position: relative;
+    width: 100%;
+}
+
+.eye {
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    right: 12px;
+    top: 11px;
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.eye:hover {
+    opacity: 1;
+}
+
+/* Shuru mein open eye ko chupa diya hai */
+.open-eye {
+    display: none;
+}
+
+button {
+    height: 42px;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    color: #f4f4f0; /* Off-white text */
+    background-color: #1a3c28; /* Dark Green */
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #122a1c; /* Thora aur dark green hover pe */
+}
